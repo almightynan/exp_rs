@@ -1,4 +1,4 @@
-# express_rs
+# exp_rs
 
 A minimal Express.js-like web server for Rust. Provides routing, middleware, request/response objects, error handling, static file serving, and query/body parsing.
 
@@ -11,7 +11,7 @@ A minimal Express.js-like web server for Rust. Provides routing, middleware, req
 
 ## Example
 ```rust
-use express_rs::{Router, Middleware, serve_static_file, parse_query, parse_json};
+use exp_rs::{Router, Middleware, serve_static_file, parse_query, parse_json};
 use hyper::{Body, Request, Response, Method, StatusCode, Server};
 use std::sync::Arc;
 use tokio::sync::Mutex;
